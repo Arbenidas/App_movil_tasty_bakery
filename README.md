@@ -1,17 +1,22 @@
-# app_gestion_pedidos
+# Tasty Bakery
 
-A new Flutter project.
+Flutter app for browsing a bakery menu and building an order. The interface is in Spanish.
 
-## Getting Started
+## What it does
 
-This project is a starting point for a Flutter application.
+- Animated splash screen and a menu grouped by category.
+- Recommended products on the home screen.
+- Cart with quantities and total, handled with Provider.
 
-A few resources to get you started if this is your first Flutter project:
+The products are sample data in `lib/data/product_data.dart`. The order is not sent to a server.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Stack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# App_movil_tasty_bakery
+Flutter, Provider, `flutter_animate`, Lottie and Google Fonts.
+
+## Run it
+
+```bash
+flutter pub get
+flutter run
+```
